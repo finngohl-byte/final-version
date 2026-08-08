@@ -203,9 +203,6 @@ function zeitUmrechner(zeit){
 
 
 button.addEventListener("click", function(){
-    if ("Notification" in window && Notification.permission === "default"){
-        Notification.requestPermission();
-    }
 
     const name_text = name.value;
     const adress_text = adress.value;
